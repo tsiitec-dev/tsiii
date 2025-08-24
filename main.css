@@ -1,0 +1,463 @@
+/*
+  ESTILOS GERAIS
+*/
+
+body {
+    background-color: #f0f8e8;
+    background-image: url('fundo-floral.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.main-content-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    margin-bottom: 50px;
+    text-align: center;
+    overflow-wrap: break-word; /* Solução para quebrar palavras longas */
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    color: #5d4a3a;
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/*
+  ESTILOS DO MENU DE NAVEGAÇÃO
+*/
+
+.main-header {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    padding: 15px 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-nav {
+    display: block;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links li {
+    margin: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #5d4a3a;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1em;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: rgba(181, 196, 139, 0.3);
+}
+
+.header-left {
+    display: none;
+}
+
+
+/*
+  ESTILOS DE LINKS E BOTÕES (GERAL)
+*/
+a.back-link,
+a.main-button,
+.form-style button,
+.contact-buttons a {
+    font-family: 'Poppins', sans-serif;
+    display: block;
+    background-color: #b5c48b;
+    color: #fff;
+    padding: 16px 0;
+    border-radius: 50px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 5px auto;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    width: 240px;
+    box-sizing: border-box;
+}
+
+a.back-link:hover,
+a.main-button:hover,
+.form-style button:hover,
+.contact-buttons a:hover {
+    background-color: #8f9b6c;
+    transform: scale(1.05);
+}
+
+/*
+  ESTILOS DE LISTAS E INFORMAÇÕES
+*/
+.info-list,
+.activity-list,
+.guest-manual-list {
+    font-family: 'Poppins', sans-serif;
+    color: #666;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.salon-section,
+.barbershop-section {
+    margin-bottom: 25px;
+}
+
+.salon-section h3,
+.barbershop-section h3 {
+    font-family: 'Playfair Display', serif;
+    color: #b5c48b;
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.info-list p,
+.activity-list p,
+.guest-manual-list p {
+    margin: 10px 0;
+}
+
+.info-list a,
+.activity-list a {
+    color: #b5c48b;
+    text-decoration: underline;
+}
+
+/*
+  ESTILOS ESPECÍFICOS PARA SEÇÕES
+*/
+#home.hero-section {
+    background-image: url('fundoo.png');
+    background-size: 100% auto;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-content {
+    padding-top: 180px;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+#home .couple-name {
+    font-family: 'Pinyon Script', cursive;
+    font-size: 4em;
+    color: #5d4a3a;
+    margin-bottom: 10px;
+}
+
+#home .hero-date,
+#home .countdown-text,
+#home .welcome-message {
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 15px;
+}
+
+.couple-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.couple-image {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border: 5px solid #f0f8e8;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    aspect-ratio: 3 / 4;
+}
+
+#terceira-imagem {
+    border: none;
+    box-shadow: none;
+}
+
+.dress-code-intro {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.dress-code-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto 40px;
+    border: none;
+    box-shadow: none;
+}
+
+.dress-code-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.dress-code-group {
+    background-color: #f8f8f8;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    max-width: 400px;
+    text-align: center;
+}
+
+.dress-code-group h3 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #5d4a3a;
+    margin-bottom: 20px;
+}
+
+.rules {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.rules p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.rules ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.rules li {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.fa-check-circle {
+    color: #28a745;
+}
+
+.fa-times-circle {
+    color: #dc3545;
+}
+
+/*
+  ESTILOS DE FORMULÁRIO APRIMORADOS
+*/
+.form-style input[type="text"],
+.form-style input[type="number"],
+.form-style textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #c9c9c9;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.06);
+    box-sizing: border-box; /* Adicionando essa linha para fixar a largura */
+}
+
+.form-style input[type="text"]:focus,
+.form-style input[type="number"]:focus,
+.form-style textarea:focus {
+    border-color: #b5c48b;
+    box-shadow: 0 0 0 3px rgba(181, 196, 139, 0.4), inset 0 1px 3px rgba(0,0,0,0.06);
+    outline: none;
+    background-color: #fff;
+}
+
+/*
+  RODAPÉ
+*/
+.main-footer {
+    text-align: center;
+    color: #333;
+    padding: 20px;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* MÍDIA QUERIES PARA ADAPTAÇÃO EM DIFERENTES TELAS */
+@media (max-width: 768px) {
+    .main-content-card {
+        padding: 20px;
+    }
+    .section-title {
+        font-size: 2em;
+    }
+    .main-nav {
+        display: none;
+    }
+    .header-left {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+    .couple-details {
+        flex-direction: column;
+    }
+
+    /* AJUSTES PARA MAIOR ESPAÇAMENTO EM TELAS MENORES */
+    .couple-gallery {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .couple-gallery img {
+        width: 100%;
+        max-width: 350px;
+        margin: 0;
+        margin-bottom: 25px;
+    }
+    
+    .dress-code-img {
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* AJUSTES ESPECÍFICOS PARA O FORMULÁRIO EM MOBILE */
+    .form-style label {
+        display: block;
+        width: 100%;
+        margin-bottom: 5px;
+        text-align: left;
+    }
+
+    .form-style input,
+    .form-style textarea {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .form-style button {
+        width: 100%;
+    }
+}
+/*
+  ESTILOS ESPECÍFICOS PARA O MANUAL DO CONVIDADO
+*/
+.manual-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.guest-manual-list {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.manual-image-wrapper {
+    flex: 1;
+    min-width: 250px;
+    max-width: 400px;
+    text-align: center;
+}
+
+.manual-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/*
+  ESTILOS ESPECÍFICOS PARA A SEÇÃO "O CASAL"
+*/
+.couple-content {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.couple-gallery,
+.our-story {
+    flex: 1;
+    min-width: 300px;
+}
+
+/*
+  TEMA VERDE PARA O CARD "O CASAL"
+*/
+.green-card {
+    background-color: rgba(181, 196, 139, 0.9);
+}
+
+.dresscode-img {
+    border: none;
+    box-shadow: none;
+}
